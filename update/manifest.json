@@ -1,6 +1,6 @@
 {
-  "version": "1.4.2",
-  "download_url": "https://raw.githubusercontent.com/Joxer1/NOVA-3D-AI-Studio/main/update/NOVA_3D_AI_Studio_Update_v1.4.2-fixed.zip",
-  "sha256": "be82edb286884c27716431765d5c3e0e8fda41f6d36efa2d6bb6e639f27d0cb6",
-  "notes": "Canlı saat özelliği ve güncelleme kaynağını otomatik düzeltme. Bu sabit paket, SHA-256 ile doğrulanmış orijinal ZIP baytlarıdır."
+  "version": "1.5.0",
+  "download_url": "https://raw.githubusercontent.com/Joxer1/NOVA-3D-AI-Studio/main/update/NOVA_3D_AI_Studio_Update_v1.5.0.zip",
+  "sha256": "9ca71b70ec8b8af33922617065b6d37689d50403744116b6350920f30703f4ba",
+  "notes": "Yazdığın tariften yerel görsel oluşturur, ardından otomatik olarak TripoSR'a aktarır. Yerel AUTOMATIC1111/Forge API bağlantı testi eklendi. Sağ üst saat ve önceki özellikler korunur."
 }
