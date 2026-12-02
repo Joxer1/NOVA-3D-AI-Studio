@@ -1,6 +1,6 @@
 {
   "version": "1.4.1",
   "download_url": "https://raw.githubusercontent.com/Joxer1/NOVA-3D-AI-Studio/main/update/NOVA_3D_AI_Studio_Update_v1.4.1.zip",
-  "sha256": "f45971c54927b8e7554647fb8edc02d94d2129e80a0dc79444b9e9b1cdf7b5cd",
-  "notes": "Sağ üst köşeye canlı tarih/saat göstergesi eklendi. GitHub güncelleme adresi otomatik tanımlanır; paket SHA-256 ile doğrulanır."
+  "sha256": "76e316bf40739592b10aaa1cb86dfce703c4a7ebce3983d9dc99fa9223dd9e66",
+  "notes": "NOVA başlığının sağ üstüne canlı tarih/saat eklendi. Güncelleme, mevcut 1.4.0 uygulamasını yedekleyerek saat özelliğini etkinleştirir."
 }
